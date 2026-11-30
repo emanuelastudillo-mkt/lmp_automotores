@@ -14,6 +14,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lmpautos.com/vehiculos/volkswagen-gol-1-6-trendline-2021/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A142.webp?v=d45659cfc52a</image:loc>
+      <image:title>Volkswagen Gol 1.6 Trendline 2021</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lmpautos.com/vehiculos/chevrolet-onix-1-4-plus-joy-2020/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -240,6 +250,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lmpautos.com/vehiculos/ford-ecosport-1-6-titanium-2013/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082.webp?v=d45659cfc52a</image:loc>
+      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082-1.webp?v=d45659cfc52a</image:loc>
+      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082-2.webp?v=d45659cfc52a</image:loc>
+      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082-3.webp?v=d45659cfc52a</image:loc>
+      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lmpautos.com/vehiculos/fiat-qubo-1-4-2012/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -272,6 +304,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lmpautos.com/vehiculos/audi-q5-2-0-s-tronic-tfsi-211-cv-2011/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A150.webp?v=d45659cfc52a</image:loc>
+      <image:title>Audi Q5 2.0 S Tronic TFSI (211 cv) 2011</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lmpautos.com/vehiculos/ford-fiesta-1-6-ambiente-mp3-2010/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -282,16 +324,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://lmpautos.com/vehiculos/volkswagen-gol-1-6-trendline-2021/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A142.webp?v=d45659cfc52a</image:loc>
-      <image:title>Volkswagen Gol 1.6 Trendline 2021</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://lmpautos.com/vehiculos/fiat-mobi-easy-way-1-0-2017/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -299,28 +331,6 @@
     <image:image>
       <image:loc>https://lmpautos.com/img/vehiculos/A140.webp?v=d45659cfc52a</image:loc>
       <image:title>Fiat Mobi Easy way 1.0 2017</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lmpautos.com/vehiculos/ford-ecosport-1-6-titanium-2013/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082.webp?v=d45659cfc52a</image:loc>
-      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082-1.webp?v=d45659cfc52a</image:loc>
-      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082-2.webp?v=d45659cfc52a</image:loc>
-      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082-3.webp?v=d45659cfc52a</image:loc>
-      <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
     </image:image>
   </url>
   <url>
@@ -343,16 +353,6 @@
     <image:image>
       <image:loc>https://lmpautos.com/img/vehiculos/A107-3.webp?v=d45659cfc52a</image:loc>
       <image:title>Volkswagen Vento 2.0 TSI Dsg Sportline 2012</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lmpautos.com/vehiculos/audi-q5-2-0-s-tronic-tfsi-211-cv-2011/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A150.webp?v=d45659cfc52a</image:loc>
-      <image:title>Audi Q5 2.0 S Tronic TFSI (211 cv) 2011</image:title>
     </image:image>
   </url>
 </urlset>
