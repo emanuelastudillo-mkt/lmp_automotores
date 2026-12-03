@@ -3,356 +3,358 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lmpautos.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://lmpautos.com/cuotas.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/volkswagen-gol-1-6-trendline-2021/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A142.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A142.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen Gol 1.6 Trendline 2021</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/chevrolet-onix-1-4-plus-joy-2020/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A075.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A075.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Onix 1.4 Plus Joy 2020</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A075-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A075-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Onix 1.4 Plus Joy 2020</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A075-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A075-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Onix 1.4 Plus Joy 2020</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A075-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A075-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Onix 1.4 Plus Joy 2020</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/citroen-jumper-435-hdi-2019/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A129.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A129.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen Jumper 435 HDI 2019</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A129-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A129-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen Jumper 435 HDI 2019</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A129-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A129-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen Jumper 435 HDI 2019</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A129-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A129-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen Jumper 435 HDI 2019</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/renault-sandero-1-6-expression-pack-2019/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A116.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A116.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Sandero 1.6 Expression Pack 2019</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/renault-kangoo-1-6-furgon-2018/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A152.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A152.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Kangoo 1.6 Furgón 2018</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A152-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A152-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Kangoo 1.6 Furgón 2018</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A152-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A152-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Kangoo 1.6 Furgón 2018</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A152-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A152-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Kangoo 1.6 Furgón 2018</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/toyota-etios-1-5-xls-2017/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A097.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A097.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Toyota Etios 1.5 XLS 2017</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A097-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A097-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Toyota Etios 1.5 XLS 2017</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A097-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A097-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Toyota Etios 1.5 XLS 2017</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A097-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A097-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Toyota Etios 1.5 XLS 2017</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/chevrolet-cruze-1-4-lt-2017/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A042.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A042.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Cruze 1.4 LT 2017</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A042-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A042-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Cruze 1.4 LT 2017</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A042-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A042-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Cruze 1.4 LT 2017</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A042-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A042-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Chevrolet Cruze 1.4 LT 2017</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/renault-clio-1-2-mio-dynamique-2016/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/volkswagen-the-beetle-1-4-tsi-design-2015/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A153.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A153.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen The Beetle 1.4 TSI Design 2015</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A153-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A153-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen The Beetle 1.4 TSI Design 2015</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A153-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A153-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen The Beetle 1.4 TSI Design 2015</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A153-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A153-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen The Beetle 1.4 TSI Design 2015</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/peugeot-208-1-5-active-2015/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A088.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A088.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Peugeot 208 1.5 Active 2015</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A088-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A088-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Peugeot 208 1.5 Active 2015</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A088-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A088-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Peugeot 208 1.5 Active 2015</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A088-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A088-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Peugeot 208 1.5 Active 2015</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/citroen-c3-1-6-vti-exclusive-2014/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A157.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A157.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A157-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A157-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A157-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A157-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/renault-clio-1-2-confort-plus-2014/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A131.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A131.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Confort Plus 2014</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A131-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A131-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Confort Plus 2014</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A131-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A131-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Confort Plus 2014</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A131-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A131-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Clio 1.2 Confort Plus 2014</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/ford-ecosport-1-6-titanium-2013/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A082-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A082-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Ford Ecosport 1.6 Titanium 2013</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/fiat-qubo-1-4-2012/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A154.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A154.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Fiat Qubo 1.4 2012</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A154-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A154-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Fiat Qubo 1.4 2012</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A154-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A154-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Fiat Qubo 1.4 2012</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A154-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A154-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Fiat Qubo 1.4 2012</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/renault-fluence-1-6-2012/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A080.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A080.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Renault Fluence 1.6 2012</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://lmpautos.com/vehiculos/audi-q5-2-0-s-tronic-tfsi-211-cv-2011/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A150.webp?v=d45659cfc52a</image:loc>
-      <image:title>Audi Q5 2.0 S Tronic TFSI (211 cv) 2011</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://lmpautos.com/vehiculos/ford-fiesta-1-6-ambiente-mp3-2010/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A158.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A158.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Ford Fiesta 1.6 Ambiente MP3 2010</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://lmpautos.com/vehiculos/chevrolet-onix-plus-1-2-2021/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lmpautos.com/vehiculos/fiat-mobi-easy-way-1-0-2017/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A140.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A140.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Fiat Mobi Easy way 1.0 2017</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/volkswagen-vento-2-0-tsi-dsg-sportline-2012/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A107.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A107.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen Vento 2.0 TSI Dsg Sportline 2012</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A107-1.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A107-1.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen Vento 2.0 TSI Dsg Sportline 2012</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A107-2.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A107-2.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen Vento 2.0 TSI Dsg Sportline 2012</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A107-3.webp?v=d45659cfc52a</image:loc>
+      <image:loc>https://lmpautos.com/img/vehiculos/A107-3.webp?v=ea68c65b0f7a</image:loc>
       <image:title>Volkswagen Vento 2.0 TSI Dsg Sportline 2012</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://lmpautos.com/vehiculos/toyota-hilux-sw4-4x4-srv-3-0-tdi-2010/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
