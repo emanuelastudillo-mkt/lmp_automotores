@@ -1050,12 +1050,11 @@ function replaceMarkedContent(html, startMarker, endMarker, content) {
 }
 
 async function updateIndexPrerender(rows) {
-  const publicRows = publicRowsSorted(rows);
-  const featuredRows = publicRows.slice(0, 6);
-
-  const featuredHtml = featuredRows.length
-    ? featuredRows.map(staticCard).join('\n')
-    : '<div class="empty">No hay vehículos publicados.</div>';
+  const hasCover = row => {
+    const id = vehicleId(row);
+    return Boolean(currentImageManifest[id]?.includes(`${id}.webp`));
+  };
+  const publicRows = publicRowsSorted(rows).sort((a, b) => Number(hasCover(b)) - Number(hasCover(a)));
 
   const ranking = rankingRows(rows, 'general', 3);
   const rankingHtml = ranking.length
@@ -1067,13 +1066,6 @@ async function updateIndexPrerender(rows) {
     : '<div class="empty">No hay vehículos publicados.</div>';
 
   let html = await readFile(indexPath, 'utf8');
-
-  html = replaceMarkedContent(
-    html,
-    '<!-- SEO_FEATURED_START -->',
-    '<!-- SEO_FEATURED_END -->',
-    featuredHtml
-  );
 
   html = replaceMarkedContent(
     html,
