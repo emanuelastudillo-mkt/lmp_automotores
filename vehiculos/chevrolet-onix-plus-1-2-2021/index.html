@@ -15,13 +15,14 @@
   <meta property="og:title" content="Chevrolet Onix Plus 1.2 2021 usado en Lomas del Mirador | LMP Autos">
   <meta property="og:description" content="Chevrolet Onix Plus 1.2 2021 usado en Lomas del Mirador. 60.000 km. Consultá precio, financiación con cuotas fijas y permuta en LMP Autos. Av. Mosconi 799.">
   <meta property="og:url" content="https://lmpautos.com/vehiculos/chevrolet-onix-plus-1-2-2021/">
-  <meta property="og:image" content="https://drive.google.com/thumbnail?id=1BjaDGivJbD-uRUsYmPHCxmKOlD3BsTEi&amp;sz=w1200">
+  <meta property="og:image" content="https://lmpautos.com/img/meta/A159.jpg?v=936170f39814">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:alt" content="Chevrolet Onix Plus 1.2 2021 usado en Lomas del Mirador">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Chevrolet Onix Plus 1.2 2021 usado en Lomas del Mirador | LMP Autos">
   <meta name="twitter:description" content="Chevrolet Onix Plus 1.2 2021 usado en Lomas del Mirador. 60.000 km. Consultá precio, financiación con cuotas fijas y permuta en LMP Autos. Av. Mosconi 799.">
-  <meta name="twitter:image" content="https://drive.google.com/thumbnail?id=1BjaDGivJbD-uRUsYmPHCxmKOlD3BsTEi&amp;sz=w1200">
+  <meta name="twitter:image" content="https://lmpautos.com/img/meta/A159.jpg?v=936170f39814">
   <meta name="twitter:image:alt" content="Chevrolet Onix Plus 1.2 2021 usado en Lomas del Mirador">
 
   <script type="application/ld+json">
@@ -48,7 +49,7 @@
     "unitCode": "KMT"
   },
   "image": [
-    "https://drive.google.com/thumbnail?id=1BjaDGivJbD-uRUsYmPHCxmKOlD3BsTEi&sz=w1200"
+    "https://lmpautos.com/img/vehiculos/A159.webp?v=936170f39814"
   ],
   "itemCondition": "https://schema.org/UsedCondition",
   "offers": {
@@ -103,7 +104,7 @@
   window.LMP_META_ALLOWED = false;
   window.LMP_META_READY = false;
   window.LMP_STATIC_VIEW_ID = "A159";
-  window.LMP_STATIC_VIEW_PARAMS = null;
+  window.LMP_STATIC_VIEW_PARAMS = {"content_ids":["A159"],"content_type":"vehicle","content_name":"Chevrolet Onix Plus 1.2 2021","content_category":"Autos usados","contents":[{"id":"A159","quantity":1}],"value":17200000,"currency":"ARS"};
   window.lmpReadMetaMatchData = function() {
     try {
       const stored = JSON.parse(sessionStorage.getItem(window.LMP_META_MATCH_STORAGE_KEY) || '{}');
@@ -232,7 +233,7 @@
 
   <div class="vehicle-layout">
     <div>
-      <div class="media"><img src="https://drive.google.com/thumbnail?id=1BjaDGivJbD-uRUsYmPHCxmKOlD3BsTEi&amp;sz=w1200" alt="Chevrolet Onix Plus 1.2 2021" referrerpolicy="no-referrer"></div>
+      <div class="media"><img src="https://lmpautos.com/img/vehiculos/A159.webp?v=936170f39814" alt="Chevrolet Onix Plus 1.2 2021" referrerpolicy="no-referrer"></div>
       
     </div>
 
@@ -308,15 +309,11 @@
 
 document.getElementById('shareVehicle')?.addEventListener('click', async function(){
   const button = this;
-  const shareData = {
-    title: "Chevrolet Onix Plus 1.2 2021 | LMP Autos",
-    text: "Mirá este Chevrolet Onix Plus 1.2 2021 en LMP Autos.",
-    url: "https://lmpautos.com/vehiculos/chevrolet-onix-plus-1-2-2021/"
-  };
+  const url = "https://lmpautos.com/vehiculos/chevrolet-onix-plus-1-2-2021/";
 
   if (navigator.share) {
     try {
-      await navigator.share(shareData);
+      await navigator.share({ url });
       if (window.LMP_META_ALLOWED && typeof window.fbq === 'function') window.fbq('trackCustom', 'share_vehicle', { vehicle_id: "A159", method: 'native' });
       return;
     } catch (error) {
@@ -325,12 +322,12 @@ document.getElementById('shareVehicle')?.addEventListener('click', async functio
   }
 
   try {
-    await navigator.clipboard.writeText(shareData.url);
+    await navigator.clipboard.writeText(url);
     button.textContent = 'Link copiado';
     if (window.LMP_META_ALLOWED && typeof window.fbq === 'function') window.fbq('trackCustom', 'share_vehicle', { vehicle_id: "A159", method: 'clipboard' });
     setTimeout(() => { button.textContent = 'Compartir ficha'; }, 1800);
   } catch (_) {
-    window.prompt('Copiá este enlace:', shareData.url);
+    window.prompt('Copiá este enlace:', url);
   }
 });
 </script>

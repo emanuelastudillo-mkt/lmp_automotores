@@ -1188,10 +1188,10 @@ function metaDrivetrain(row) {
   return '';
 }
 
-async function metaImages(row) {
+async function metaImages(row, limit = 10) {
   const id = vehicleId(row);
   const sourceFiles = Array.isArray(currentImageManifest?.[id])
-    ? currentImageManifest[id].slice(0, 10)
+    ? currentImageManifest[id].slice(0, limit)
     : [];
 
   if (!id || !sourceFiles.length) return [];
@@ -1205,11 +1205,18 @@ async function metaImages(row) {
 
     const targetFile = sourceFile.replace(/\.webp$/i, '.jpg');
     const targetPath = path.join(metaImagesDir, targetFile);
-    const output = await sharp(sourcePath)
+    let output = await sharp(sourcePath)
       .flatten({ background: '#ffffff' })
       .jpeg({ quality: 90, chromaSubsampling: '4:4:4' })
       .toBuffer();
 
+    if (urls.length === 0 && output.length >= 600000) {
+      output = await sharp(sourcePath)
+        .flatten({ background: '#ffffff' })
+        .resize({ width: 900, height: 900, fit: 'inside', withoutEnlargement: true })
+        .jpeg({ quality: 78, mozjpeg: true })
+        .toBuffer();
+    }
     await writeBufferIfChanged(targetPath, output);
     urls.push(
       `${SITE_URL}/img/meta/${encodeURIComponent(targetFile)}?v=${encodeURIComponent(version)}`
@@ -1276,6 +1283,14 @@ async function generateMetaCatalog(rows) {
       rowValue(row, 'Cotizacion al día', 'Cotizacion al dia')
     );
 
+    // Cada ficha necesita su portada JPEG, incluso si no cumple los requisitos del feed.
+    const eligible = Boolean(id && marca && modelo && anio && mileage && price);
+    const images = await metaImages(row, eligible ? 10 : 1);
+    images.forEach(image => {
+      const pathname = new URL(image).pathname;
+      expectedImages.add(decodeURIComponent(path.basename(pathname)));
+    });
+
     if (!price) {
       skippedWithoutPrice += 1;
       continue;
@@ -1286,16 +1301,10 @@ async function generateMetaCatalog(rows) {
       continue;
     }
 
-    const images = await metaImages(row);
     if (!images.length) {
       skippedWithoutImage += 1;
       continue;
     }
-
-    images.forEach(image => {
-      const pathname = new URL(image).pathname;
-      expectedImages.add(decodeURIComponent(path.basename(pathname)));
-    });
 
     const slug = vehicleSlug(row);
     const values = [
@@ -1578,6 +1587,10 @@ function vehiclePageHtml(row, generatedAt) {
   const advance = formatArs(rowValue(row, 'Anticipo MINIMO', 'Anticipo mínimo'));
   const images = vehicleImages(row);
   const image = images[0] || '';
+  const localCover = localVehicleImages(row)[0];
+  const preview = localCover
+    ? localCover.replace('/img/vehiculos/', '/img/meta/').replace(/\.webp\?/, '.jpg?')
+    : image;
   const slug = vehicleSlug(row);
   const url = `${SITE_URL}/vehiculos/${slug}/`;
   const appUrl = `${SITE_URL}/?vehiculo=${encodeURIComponent(slug)}`;
@@ -1611,13 +1624,14 @@ function vehiclePageHtml(row, generatedAt) {
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="${escapeHtml(url)}">
-  <meta property="og:image" content="${escapeHtml(image || `${SITE_URL}/banner-1.webp`)}">
+  ${preview ? `<meta property="og:image" content="${escapeHtml(preview)}">` : ''}
+  ${localCover ? '<meta property="og:image:type" content="image/jpeg">' : ''}
   <meta property="og:image:alt" content="${escapeHtml(`${marca} ${modelo}${anio ? ` ${anio}` : ''} usado en Lomas del Mirador`)}">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(title)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
-  <meta name="twitter:image" content="${escapeHtml(image || `${SITE_URL}/banner-1.webp`)}">
+  ${preview ? `<meta name="twitter:image" content="${escapeHtml(preview)}">` : ''}
   <meta name="twitter:image:alt" content="${escapeHtml(`${marca} ${modelo}${anio ? ` ${anio}` : ''} usado en Lomas del Mirador`)}">
 
   <script type="application/ld+json">
@@ -1776,15 +1790,11 @@ ${breadcrumbJsonLd(row, url)}
 
 document.getElementById('shareVehicle')?.addEventListener('click', async function(){
   const button = this;
-  const shareData = {
-    title: ${scriptJson(`${marca} ${modelo}${anio ? ` ${anio}` : ''} | LMP Autos`)},
-    text: ${scriptJson(`Mirá este ${marca} ${modelo}${anio ? ` ${anio}` : ''} en LMP Autos.`)},
-    url: ${scriptJson(url)}
-  };
+  const url = ${scriptJson(url)};
 
   if (navigator.share) {
     try {
-      await navigator.share(shareData);
+      await navigator.share({ url });
       if (window.LMP_META_ALLOWED && typeof window.fbq === 'function') window.fbq('trackCustom', 'share_vehicle', { vehicle_id: ${scriptJson(vehicleId(row))}, method: 'native' });
       return;
     } catch (error) {
@@ -1793,12 +1803,12 @@ document.getElementById('shareVehicle')?.addEventListener('click', async functio
   }
 
   try {
-    await navigator.clipboard.writeText(shareData.url);
+    await navigator.clipboard.writeText(url);
     button.textContent = 'Link copiado';
     if (window.LMP_META_ALLOWED && typeof window.fbq === 'function') window.fbq('trackCustom', 'share_vehicle', { vehicle_id: ${scriptJson(vehicleId(row))}, method: 'clipboard' });
     setTimeout(() => { button.textContent = 'Compartir ficha'; }, 1800);
   } catch (_) {
-    window.prompt('Copiá este enlace:', shareData.url);
+    window.prompt('Copiá este enlace:', url);
   }
 });
 </script>
