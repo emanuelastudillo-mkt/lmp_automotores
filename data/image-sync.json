@@ -200,31 +200,6 @@
         }
       ]
     },
-    "A152": {
-      "manualCover": false,
-      "items": [
-        {
-          "file": "A152.webp",
-          "source": "drive:12Ie2Btv_rviawTCgAMmAXIuyhWaZzEqb",
-          "logicalOrder": 1
-        },
-        {
-          "file": "A152-1.webp",
-          "source": "drive:1C3BMTXKUsRnyxGKQwvG-apUTULO7N58x",
-          "logicalOrder": 2
-        },
-        {
-          "file": "A152-2.webp",
-          "source": "drive:1FodCiPtFZGNZLqriOuO7RUN4qUlcsf_7",
-          "logicalOrder": 3
-        },
-        {
-          "file": "A152-3.webp",
-          "source": "drive:1pYNuM_RFI4z84A4a_zFxZjDvZ6vsAbFu",
-          "logicalOrder": 4
-        }
-      ]
-    },
     "A153": {
       "manualCover": false,
       "items": [
