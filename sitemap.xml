@@ -218,24 +218,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://lmpautos.com/vehiculos/citroen-c3-1-6-vti-exclusive-2014/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A157.webp?v=dab4516bdb68</image:loc>
-      <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A157-1.webp?v=dab4516bdb68</image:loc>
-      <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A157-2.webp?v=dab4516bdb68</image:loc>
-      <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://lmpautos.com/vehiculos/renault-clio-1-2-confort-plus-2014/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
@@ -339,6 +321,24 @@
     <image:image>
       <image:loc>https://lmpautos.com/img/vehiculos/A159.webp?v=dab4516bdb68</image:loc>
       <image:title>Chevrolet Onix Plus 1.2 2021</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lmpautos.com/vehiculos/citroen-c3-1-6-vti-exclusive-2014/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A157.webp?v=dab4516bdb68</image:loc>
+      <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A157-1.webp?v=dab4516bdb68</image:loc>
+      <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A157-2.webp?v=dab4516bdb68</image:loc>
+      <image:title>Citroen C3 1.6 VTI Exclusive 2014</image:title>
     </image:image>
   </url>
 </urlset>
