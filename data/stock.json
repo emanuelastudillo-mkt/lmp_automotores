@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:10:06.080Z",
+  "generatedAt": "2026-12-17T06:00:58.389Z",
   "source": "Google Sheets CSV publicado",
   "rowCount": 163,
-  "contentHash": "db5074a017da14f1ed913a0ae12ad9bed5e3673b81f273f0ca41c0722c962821",
+  "contentHash": "4c8dd7b7c4b72ef017d6e646f660d338c4b25dabe2f94a768a6bae6e9974ae75",
   "rows": [
     {
       "0": "A032",
@@ -5516,7 +5516,7 @@
     {
       "0": "$1.619",
       "Marca": "Oficial",
-      "Modelo": "$1.707,91",
+      "Modelo": "$1.707,92",
       "Año": "Blue",
       "Kilometraje": "",
       "Color": "",
