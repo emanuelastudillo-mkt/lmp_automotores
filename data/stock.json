@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:06:57.035Z",
+  "generatedAt": "2026-12-19T21:26:07.390Z",
   "source": "Google Sheets CSV publicado",
   "rowCount": 163,
-  "contentHash": "d8a2867e650b0ffbb610a9afdaff2068c28fda28af12494cc0ca3a74f3d41a53",
+  "contentHash": "d341a9216447120dbcf7e8664070b520e31a03723fd715302a3882bcaf5b0b67",
   "rows": [
     {
       "0": "A032",
@@ -4734,7 +4734,7 @@
     {
       "0": "A140",
       "Marca": "Fiat",
-      "Modelo": "Mobi Easy way 1.0",
+      "Modelo": "Mobi Easy Pack Top 1.0",
       "Año": "2017",
       "Kilometraje": "74.000",
       "Color": "Gris",
