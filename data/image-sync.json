@@ -135,6 +135,26 @@
         }
       ]
     },
+    "A107": {
+      "manualCover": true,
+      "items": [
+        {
+          "file": "A107-1.webp",
+          "source": "drive:19MMP1fEPuZhSnmiSMOAcIk8PRZCO3Y0D",
+          "logicalOrder": 2
+        },
+        {
+          "file": "A107-2.webp",
+          "source": "drive:1YmaTgHxYNGolumkgKe8H7hu0F8aD96_9",
+          "logicalOrder": 3
+        },
+        {
+          "file": "A107-3.webp",
+          "source": "drive:1ALbkPVj6edvp844NCK9LWDqm7vu7VdIN",
+          "logicalOrder": 4
+        }
+      ]
+    },
     "A129": {
       "manualCover": true,
       "items": [
@@ -321,6 +341,14 @@
       ]
     },
     "A163": {
+      "manualCover": false,
+      "items": []
+    },
+    "A164": {
+      "manualCover": false,
+      "items": []
+    },
+    "A165": {
       "manualCover": false,
       "items": []
     }
