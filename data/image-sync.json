@@ -85,26 +85,6 @@
         }
       ]
     },
-    "A097": {
-      "manualCover": true,
-      "items": [
-        {
-          "file": "A097-1.webp",
-          "source": "drive:1oAutY6atA4yxUM19Kal6hTZXcszVsHfA",
-          "logicalOrder": 2
-        },
-        {
-          "file": "A097-2.webp",
-          "source": "drive:1PPmvAqHvOfb_iwnstyI8lU2jJvIIl8Vr",
-          "logicalOrder": 3
-        },
-        {
-          "file": "A097-3.webp",
-          "source": "drive:1_Pb5_ya4QmcRuLnLGdNiEhAdYbkK24ZK",
-          "logicalOrder": 4
-        }
-      ]
-    },
     "A113": {
       "manualCover": true,
       "items": [
@@ -151,26 +131,6 @@
         {
           "file": "A107-3.webp",
           "source": "drive:1ALbkPVj6edvp844NCK9LWDqm7vu7VdIN",
-          "logicalOrder": 4
-        }
-      ]
-    },
-    "A129": {
-      "manualCover": true,
-      "items": [
-        {
-          "file": "A129-1.webp",
-          "source": "drive:1tZGAOmRHLYq-blK0UdEenFq_Act6VHrg",
-          "logicalOrder": 2
-        },
-        {
-          "file": "A129-2.webp",
-          "source": "drive:1sw8c1-BggkPKD4bFhzgSWr_MsBHlH3GC",
-          "logicalOrder": 3
-        },
-        {
-          "file": "A129-3.webp",
-          "source": "drive:1vnvn-TW6o2AgCGR5bLoWPw3hgS-Be-2p",
           "logicalOrder": 4
         }
       ]
@@ -242,51 +202,6 @@
           "file": "A153-3.webp",
           "source": "drive:11K9-ei-5i4cZEg5w33jU9wdbvrIqY9zL",
           "logicalOrder": 4
-        }
-      ]
-    },
-    "A154": {
-      "manualCover": false,
-      "items": [
-        {
-          "file": "A154.webp",
-          "source": "drive:1Ee2cV1QD_imSCmFPEonamISg8xMdsEIf",
-          "logicalOrder": 1
-        },
-        {
-          "file": "A154-1.webp",
-          "source": "drive:1w1uf_5AwtUtfSwo0ZovLe_u2q_AAbSTy",
-          "logicalOrder": 2
-        },
-        {
-          "file": "A154-2.webp",
-          "source": "drive:1nO2ytXiXFCKyAcgKN-KzD0tq7zBBstgG",
-          "logicalOrder": 3
-        },
-        {
-          "file": "A154-3.webp",
-          "source": "drive:1PzwClfwGu-Nad9Maoy3-kRjDLH9R96CG",
-          "logicalOrder": 4
-        }
-      ]
-    },
-    "A157": {
-      "manualCover": false,
-      "items": [
-        {
-          "file": "A157.webp",
-          "source": "drive:1z2bNbYhZRwdGx2HBIhMEnmKgkCz7TIZQ",
-          "logicalOrder": 1
-        },
-        {
-          "file": "A157-1.webp",
-          "source": "drive:1up09iisvW9lCtaWtPaVbwV8g1KFGRRao",
-          "logicalOrder": 2
-        },
-        {
-          "file": "A157-2.webp",
-          "source": "drive:1amI--HxCAB6TRNofS8h4HHytwheHAE3e",
-          "logicalOrder": 3
         }
       ]
     },
