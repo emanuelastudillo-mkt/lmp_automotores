@@ -14,14 +14,10 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lmpautos.com/vehiculos/volkswagen-gol-1-6-trendline-2021/</loc>
+    <loc>https://lmpautos.com/vehiculos/chevrolet-spin-1-8-lt-mt-2025/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A142.webp?v=1db2e5693236</image:loc>
-      <image:title>Volkswagen Gol 1.6 Trendline 2021</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/chevrolet-onix-1-4-plus-joy-2020/</loc>
@@ -105,28 +101,6 @@
     <image:image>
       <image:loc>https://lmpautos.com/img/vehiculos/A162.webp?v=1db2e5693236</image:loc>
       <image:title>Peugeot 208 1.6 Feline 2016</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lmpautos.com/vehiculos/renault-clio-1-2-mio-dynamique-2016/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113.webp?v=1db2e5693236</image:loc>
-      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113-1.webp?v=1db2e5693236</image:loc>
-      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113-2.webp?v=1db2e5693236</image:loc>
-      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lmpautos.com/img/vehiculos/A113-3.webp?v=1db2e5693236</image:loc>
-      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
     </image:image>
   </url>
   <url>
@@ -248,12 +222,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://lmpautos.com/vehiculos/chevrolet-spin-1-8-lt-mt-2025/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://lmpautos.com/vehiculos/chevrolet-onix-plus-1-2-2021/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
@@ -264,10 +232,48 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lmpautos.com/vehiculos/volkswagen-gol-1-6-trendline-2021/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A142.webp?v=1db2e5693236</image:loc>
+      <image:title>Volkswagen Gol 1.6 Trendline 2021</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lmpautos.com/vehiculos/renault-logan-ph2-life-1-6-2020/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lmpautos.com/vehiculos/ford-ka-1-5-2018/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lmpautos.com/vehiculos/renault-clio-1-2-mio-dynamique-2016/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113.webp?v=1db2e5693236</image:loc>
+      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113-1.webp?v=1db2e5693236</image:loc>
+      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113-2.webp?v=1db2e5693236</image:loc>
+      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lmpautos.com/img/vehiculos/A113-3.webp?v=1db2e5693236</image:loc>
+      <image:title>Renault Clio 1.2 Mio Dynamique 2016</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lmpautos.com/vehiculos/volkswagen-vento-2-0-tsi-dsg-sportline-2012/</loc>
