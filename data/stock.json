@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:04:32.182Z",
+  "generatedAt": "2026-12-30T06:42:06.396Z",
   "source": "Google Sheets CSV publicado",
   "rowCount": 167,
-  "contentHash": "5ac7d362c6ca311c25d25ee4810aa156c31f507458dda4c8acc64a1ca3d162bd",
+  "contentHash": "3caa9dbf1313fa2ab232a0e3f2d8192b1bcb21c75e09ea4531334271d07f436b",
   "rows": [
     {
       "0": "A032",
@@ -3041,9 +3041,9 @@
       "Propietario": "Consignación",
       "Precio publicado Uds": "$8.900",
       "Precio de contado Uds": "$8.900",
-      "MAX FINAN": "$8.800.000",
+      "MAX FINAN": "$8.900.000",
       "Anticipo MINIMO": "$6.500.000",
-      "Cotizacion al día": "$15.300.000",
+      "Cotizacion al día": "$15.400.000",
       "Estado actual del auto": "DISPONIBLE",
       "% de anticipo": "42%",
       "Ultima publicacion": "21/08/2026",
@@ -3063,7 +3063,7 @@
       "Seguridad": "58",
       "Calificacion General": "66",
       "Destacado": "",
-      "Oportunidad": "46"
+      "Oportunidad": "47"
     },
     {
       "0": "A036",
@@ -5652,7 +5652,7 @@
     {
       "0": "$1.629",
       "Marca": "Oficial",
-      "Modelo": "$1.719,10",
+      "Modelo": "$1.719,12",
       "Año": "Blue",
       "Kilometraje": "",
       "Color": "",
