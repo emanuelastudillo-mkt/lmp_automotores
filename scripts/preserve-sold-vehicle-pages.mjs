@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { siteCredit } from './site-credit.mjs';
 
 function esc(value = '') {
   return String(value)
@@ -123,6 +124,7 @@ function soldPage({ slug, name, vehicleId }) {
     seller:{'@type':'AutoDealer',name:'LMP Autos',telephone:'+54 9 11 3262-7744',address:{'@type':'PostalAddress',streetAddress:'Av. Mosconi 799',addressLocality:'Lomas del Mirador',addressRegion:'Buenos Aires',addressCountry:'AR'}}
   })}
   </script>
+  <link rel="stylesheet" href="/firma-web.css">
 </head>
 <body>
 ${recovered}
@@ -144,7 +146,10 @@ ${recovered}
     <div class="trust"><div><b>Financiación</b>Opciones según la unidad.</div><div><b>Permutas</b>Tomamos vehículos en parte de pago.</div><div><b>Agencia física</b>Av. Mosconi 799, Lomas del Mirador.</div></div>
   </div>
 </article></div></main>
-<footer><div class="wrap">LMP Autos · WhatsApp 11 3262-7744 · Av. Mosconi 799, Lomas del Mirador</div></footer>
+<footer>
+  <div class="wrap">LMP Autos · WhatsApp 11 3262-7744 · Av. Mosconi 799, Lomas del Mirador</div>
+  <div class="wrap credit-row">${siteCredit}</div>
+</footer>
 </body></html>\n`;
 }
 

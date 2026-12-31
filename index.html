@@ -1830,8 +1830,7 @@
       display:flex;
       justify-content:center;
       align-items:center;
-      gap:7px;
-      margin:14px 0 8px
+      gap:7px
     }
     .site-version-row .site-version{
       margin:0
@@ -1845,7 +1844,7 @@
       text-underline-offset:2px
     }
     .site-version-link:hover{
-      color:#333
+      color:#fff
     }
 
     @media(max-width:760px){
@@ -3419,6 +3418,7 @@
       header nav button,header nav a{padding:9px 7px;font-size:11px}
     }
 </style>
+  <link rel="stylesheet" href="/firma-web.css">
 </head>
 <body>
   
@@ -4391,7 +4391,14 @@
       </a>
     </div>
 
-    <!-- Próxima mejora: bloque de calificación y reseñas de Google. -->
+  </div>
+  <div class="shell credit-row">
+    <div class="site-version-row">
+      <div class="site-version" aria-label="Versión del sitio">lmpautos V1.37.5</div>
+      <span class="site-version" aria-hidden="true">·</span>
+      <a class="site-version-link" href="?stock=interno" rel="nofollow">catálogo</a>
+    </div>
+    <span class="site-credit">Diseño, desarrollo y gestión web <a href="https://emanuelmkt.com.ar/" target="_blank" rel="noopener" aria-label="Emanuel Astudillo (abre en otra pestaña)"><span class="credit-mark" aria-hidden="true">e<span>.</span></span>Emanuel Astudillo<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M4 4h8v8"/></svg></a></span>
   </div>
 </footer>
 
@@ -9324,10 +9331,5 @@ setTimeout(()=>{
 },0);
 </script>
 
-  <div class="site-version-row">
-    <div class="site-version" aria-label="Versión del sitio">lmpautos V1.37.5</div>
-    <span class="site-version" aria-hidden="true">·</span>
-    <a class="site-version-link" href="?stock=interno" rel="nofollow">catálogo</a>
-  </div>
 </body>
 </html>

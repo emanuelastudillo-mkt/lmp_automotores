@@ -11,6 +11,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { siteCredit } from './site-credit.mjs';
 
 const CSV_URL =
   process.env.STOCK_CSV_URL ||
@@ -1700,6 +1701,7 @@ ${breadcrumbJsonLd(row, url)}
       .seo-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
     }
   </style>
+  <link rel="stylesheet" href="/firma-web.css">
 </head>
 <body>
 <header>
@@ -1763,6 +1765,7 @@ ${breadcrumbJsonLd(row, url)}
   ${generatedAt ? ` · Stock actualizado ${escapeHtml(new Date(generatedAt).toLocaleDateString('es-AR'))}` : ''}
   · <a href="${SITE_URL}/privacidad.html">Privacidad</a>
   · <button id="privacyPreferences" type="button">Preferencias de privacidad</button>
+  <div class="credit-row credit-row-light">${siteCredit}</div>
 </footer>
 <script>
 (function(){
