@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:38:44.030Z",
+  "generatedAt": "2026-12-31T19:56:26.765Z",
   "source": "Google Sheets CSV publicado",
   "rowCount": 167,
-  "contentHash": "850ec7c69147ff6dde033375f1185b679199c4b04b0d5b20c1da5275415ba6f2",
+  "contentHash": "02ec7cd72a82e8ea9d56e433127d49d8718138ccfc51b3127ba80c1dfb6a4c10",
   "rows": [
     {
       "0": "A032",
@@ -3826,7 +3826,7 @@
       "MAX FINAN": "$7.000.000",
       "Anticipo MINIMO": "$7.700.000",
       "Cotizacion al día": "$14.700.000",
-      "Estado actual del auto": "RESERVADO",
+      "Estado actual del auto": "VENDIDO",
       "% de anticipo": "52%",
       "Ultima publicacion": "30/07/2026",
       "Reel": "si",
@@ -4275,7 +4275,7 @@
       "Fotos": "si",
       "Combustible": "Nafta",
       "Transmision": "Automatica",
-      "Fecha de salida o venta": "12 - DIC - 2026",
+      "Fecha de salida o venta": "",
       "Foto 1": "https://drive.google.com/file/d/1hoKvBavVbhaK8vY7Eid5I5374XH9FWAm/view?usp=sharing",
       "Foto 2": "https://drive.google.com/file/d/19MMP1fEPuZhSnmiSMOAcIk8PRZCO3Y0D/view?usp=sharing",
       "Foto 3": "https://drive.google.com/file/d/1YmaTgHxYNGolumkgKe8H7hu0F8aD96_9/view?usp=sharing",

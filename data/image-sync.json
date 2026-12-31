@@ -85,26 +85,6 @@
         }
       ]
     },
-    "A113": {
-      "manualCover": true,
-      "items": [
-        {
-          "file": "A113-1.webp",
-          "source": "drive:1MVtfQ2M8rhqYWBCgOiq3K20ZSY8Zwo8F",
-          "logicalOrder": 2
-        },
-        {
-          "file": "A113-2.webp",
-          "source": "drive:1y3Zd8WaAyYT5yO68aMVMAsr6tPjrGChJ",
-          "logicalOrder": 3
-        },
-        {
-          "file": "A113-3.webp",
-          "source": "drive:1a2MOei_dkVW2qnbOkK7D87x0RMc5CKJB",
-          "logicalOrder": 4
-        }
-      ]
-    },
     "A116": {
       "manualCover": false,
       "items": [
